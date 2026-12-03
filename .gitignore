@@ -18,7 +18,6 @@ env/
 .eggs/
 .tox/
 .pytest_cache/
-.vscode/
 .eggs/
 
 .workon
@@ -35,3 +34,5 @@ t2.py
 dist
 
 /.mypy_cache/
+config.bat
+node_modules
