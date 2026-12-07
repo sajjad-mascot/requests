@@ -4,6 +4,8 @@ import ssl
 import threading
 
 
+import utils.transport
+import utils.session
 def consume_socket_content(sock, timeout=0.5):
     chunks = 65536
     content = b""
